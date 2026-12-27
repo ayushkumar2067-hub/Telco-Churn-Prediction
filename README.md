@@ -59,3 +59,6 @@ The notebook's confusion-matrix and ROC cells reuse prediction variables from th
 Open the linked notebook to inspect all code and saved outputs. To rerun it, open it in Google Colab or Jupyter, provide the Telco customer churn dataset expected by the loading cell, and run the cells in sequence. The dataset itself is not included in this repository.
 
 **Tools:** Python, pandas, Matplotlib, Seaborn and scikit-learn. The notebook contains the detailed implementation and plots; the PNG files in this repository are selected saved outputs.
+
+
+**Code:** [Python export of the notebook](telco_churn_final.py). The loading cell expects `WA_Fn-UseC_-Telco-Customer-Churn.csv` in the working directory. NumPy is also used.
